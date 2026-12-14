@@ -17,6 +17,8 @@
   &nbsp;·&nbsp; <b>⭐ 原项目</b> <a href="https://github.com/museaigen/awesome-muse-prompts">museaigen/awesome-muse-prompts</a>
 </p>
 
+⭐ 觉得有用？点个 Star
+
 # Awesome Muse Prompts · 精选 AI 视频与图片提示词库
 
 > **每一张封面，都是一条能直接复刻的提示词。**
